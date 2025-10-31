@@ -4,6 +4,7 @@ This is a page to note done current and future development ideas, features and m
 
 Things we would like to focus on (in no particular order):
 * Add KDC I & II to Oasis
+* Add template experiment to the Oasis database to ease adding new data 
 * Implement filtering on the type of experiment in the frontend (to be able to see only KDC II for example)
 * Make sure AcidWatch looks reasonable on the phone
 * Look again into using of Equinor colors in the frontend (or at least something that goes well with Equinor green)
