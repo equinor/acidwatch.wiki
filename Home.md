@@ -1,1 +1,1 @@
-Welcome to the acidwatch wiki!
+Welcome to the AcidWatch wiki!
